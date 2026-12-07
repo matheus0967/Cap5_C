@@ -1,0 +1,19 @@
+
+#include <stdio.h>
+
+int main()
+{
+    float horas, valorHora, salario;
+
+    printf("Digite a quantidade de horas trabalhadas: ");
+    scanf("%f", &horas);
+
+    printf("Digite o valor recebido por hora: ");
+    scanf("%f", &valorHora);
+
+    salario = horas * valorHora;
+
+    printf("O salario total e: R$ %.2f\n", salario);
+
+    return 0;
+}
