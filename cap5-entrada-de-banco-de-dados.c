@@ -1,22 +1,19 @@
-#include<stdio.h>
+
+#include <stdio.h>
 
 int main()
-
 {
-   //emtrada de dados com scanf
-   char nome[50];
-    
-   //mensagem para o temrinal
-   printf("qaul é seu nome?");
-   //entrada de dados no terminal 
-   scanf("%s", nome);
-   //saudação 
-   printf("Olá %s", nome);
-    
+    // Declaracao da variavel
+    char nome[50];
 
+    // Mensagem no terminal
+    printf("Qual e seu nome? ");
 
+    // Entrada de dados
+    scanf("%49s", nome);
 
+    // Saudacao
+    printf("Ola, %s!\n", nome);
 
-
-
+    return 0;
 }
